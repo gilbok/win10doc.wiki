@@ -1,4 +1,4 @@
-# 윈도우10 - App to App Communication과 App Services
+# App to App Communication과 App Services
 
 앱은 섬이 아니다. 윈도우 10은 앱들 사이에 소통이 가능하게 하는 여러가지 기술을 제공하고 있다. 이번 특집호에서는 그 중 App to App Communication과 App Services에 대해 지면을 할애하였다.
 
